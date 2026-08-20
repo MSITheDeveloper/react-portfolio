@@ -1,16 +1,49 @@
-# React + Vite
+# 🚀 Full-Stack & Frontend Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, component-driven personal portfolio web application built with **React**, **Vite**, and **CSS3**. Engineered for performance, responsive accessibility across devices, and structured data segregation.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Features
 
-## React Compiler
+- **⚡ Fast Build & HMR**: Bundled with Vite for instant Hot Module Replacement and optimized asset delivery.
+- **📱 Responsive Architecture**: Fluid layouts using CSS Grid and Flexbox, fully optimized for mobile, tablet, and desktop viewports.
+- **🧩 Modular Component Design**: Reusable and decoupled React components (`Hero`, `Skills`, `Projects`, `Education`).
+- **🗃️ Centralized Data Management**: Single-source-of-truth configuration file (`portfolioData.js`) allowing instant UI content updates without altering layout logic.
+- **🎨 Modern Dark UI**: Sleek, developer-focused aesthetic built with customizable CSS custom properties (variables).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend Framework**: React 18 / 19
+- **Bundler & Build Tool**: Vite
+- **Styling**: CSS3 (Modern CSS Variables, Flexbox, CSS Grid)
+- **Icons**: Lucide React
+- **Code Quality**: ESLint
+
+---
+
+## 📂 Project Structure
+
+```text
+portfolio-website/
+├── public/              # Static public assets
+├── src/
+│   ├── components/      # Modular UI components
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Skills.jsx
+│   │   ├── Projects.jsx
+│   │   └── Education.jsx
+│   ├── data/
+│   │   └── portfolioData.js  # Centralized portfolio content
+│   ├── App.css          # Global styling & CSS variables
+│   ├── App.jsx          # Root layout & component assembly
+│   ├── index.css        # Base reset
+│   └── main.jsx         # Application entry point
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+└── vite.config.js
